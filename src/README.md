@@ -49,3 +49,17 @@ The application uses a simple data model with meaningful identifiers:
    - Grade level
 
 All data is stored in memory, which means data will be reset when the server restarts.
+
+## Testing
+
+From the repository root, install the project dependencies (including pytest):
+
+```sh
+python -m pip install -r requirements.txt
+```
+
+Run the API tests with:
+
+```sh
+python -m pytest
+```
